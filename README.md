@@ -1,6 +1,6 @@
 # Hi, I'm Jenna Leigh
 
-I'm a **Computer Science student at Whitworth University**, graduating in **December 2027**.  
+I'm a **Computer Science student at Whitworth University**, graduating in **May 2027**.  
 I’m passionate about building software that makes life better for people, learning new technologies, and working on projects that combine creativity with technical problem-solving.
 
 ## ⚡ Quick Facts:
